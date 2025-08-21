@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+         <img src="/logo.png" alt="SMK Negeri 1 Sby">
+      </div>
+      <ul>
+        <li>
+          <a href="tentangsaya.html" class="brnd">Beranda</a>
+        </li>
+        <li>
+          <a href="#keahlian" class="ahlian">Keahlian</a>
+        </li>
+        <li>
+          <a href="#prestasi" class="juara">Prestasi</a>
+        </li>
+        <li>
+          <a href="#hubungi" class="hub">Hubungi</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <section class="home">
+    <div class="home-img">
+      <img src="ryujin-removebg-preview.png" alt="">
+    </div>
+    <div class="home-content">
+      <h1>Hi, di sini dengan <span>Vania Afrin</span></h1>
+      <h3 class="typing-text">Siswi SMKN 1 Surabaya</h3>
+      <p>Saya adalah seorang siswi kelas 10 jurusan Rekayasa Perangkat Lunak di SMK Negeri 1 Surabaya. Saat ini saya sedang dalam proses belajar membuat website untuk data diri.
+        Selain fokus belajar teknologi, saya juga memiliki kegiatan lain di luar sekolah dalam bidang seni yaitu seni tari. Salah satu
+        event terbesar yang pernah saya lakukan dalam bidang ini yaitu sebagi bagian hiburan di acara HUT RI ke-79 dan peringatan hari pahlawan.
+    </p>
+     
+      <a href="keahlian.html" class="btn">Lebih Lengkap</a>
+    </div>
+  </section>
+  
+    <section class="keahlian" id="keahlian">
+      
+      <div class="keahlian-container">
+        <h2>Keahlian</h2>
+        <h4>Pengalaman dalam bidang seni tari🎭</h4>
+      </div>
+      
+      <div class="card-container">
+        <div class="card1">
+          <img src="Event 17 ags.jpg" alt="">
+          <div class="card-content">
+            <h3>Hiburan HUT RI Ke-79 Jawa Timur</h3>
+            <p></p>
+          </div>
+        </div>
+        <div class="card1">
+          <img src="Pahlawan 10 Nov.jpg" alt="">
+          <div class="card-content">
+            <h3>Hiburan Hari Pahlawan Jawa Timur</h3>
+            <p></p>
+          </div>
+        </div>
+        <div class="card1">
+          <img src="Pawai Jl Tunjungan.jpg" alt="">
+          <div class="card-content">
+            <h3>Pawai Surabaya Juang</h3>
+            <p></p>
+          </div>
+        </div>
+        <div class="card1">
+          <img src="Pawai BMI 13 OKT.jpg" alt="">
+          <div class="card-content">
+            <h3>Karnaval BBI/BBWI</h3>
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prestasi" id="prestasi">
+      <h2>Prestasi</h2>
+
+      <div class="prestai-container">
+        <div class="card2">
+          <img src="lt3.jpg" alt="">
+          <div class="card2-content">
+            <h3>Juara 3 LT 3 Kota Surabaya</h3>
+          </div>
+        </div>
+        <div class="card2">
+          <img src="garuda.jpg" alt="">
+          <div class="card2-content">
+            <h3>Pramuka Garuda 2023</h3>
+          </div>
+        </div>
+        <div class="card2">
+          <img src="scc.jpg" alt="">
+          <div class="card2-content">
+            <h3>Juara 2 Lomba SCC Kota Surabaya</h3>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="hubungi" id="hubungi">
+      <header>
+        <h3>Hubungi Saya</h3>
+      </header>
+
+      <div class="mengirim">
+        <form action="proses-mengirim.php" method="post">
+            <fieldset>
+                <p>
+                    <label for="nama">Nama: </label>
+                    <input type="text" name="nama" id="nama" placeholder="Nama lengkap" required />
+                </p>
+                <p>
+                    <label for="email">Email: </label>
+                    <input type="email" name="email" id="email" placeholder="Email" required />
+                </p>
+                <p>
+                    <label for="pesan">Pesan: </label>
+                    <textarea name="pesan" id="pesan" placeholder="Ketik pesan" required></textarea>
+                </p>
+                <p>
+                    <input type="submit" value="Kirim" name="kirim" />
+                </p>
+            </fieldset>
+        </form>
+    
+        <div class="status">
+            <?php if (isset($_GET['status'])): ?>
+                <p>
+                    <?php
+                    if ($_GET['status'] == 'sukses') {
+                        echo "Pendaftaran siswa baru berhasil!";
+                    } else {
+                        echo "Pendaftaran gagal!";
+                    }
+                    ?>
+                </p>
+            <?php endif; ?>
+        </div>
+    </div>
+      
+    </section>
+</body>
+</html>
